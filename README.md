@@ -1,6 +1,6 @@
 # MV-Forcing: Long Multi-View Video Generation via 4D-Grounded Spatio-Temporal Self-Forcing
 
-### [Project Page](https://galfiebelman.github.io/mv-forcing/) | [ArXiv](https://arxiv.org/abs/2607.05376)
+### [Project Page](https://galfiebelman.github.io/mv-forcing/) | [ArXiv](https://arxiv.org/abs/2607.05376) | [Demo](https://huggingface.co/spaces/galfiebelman/mv-forcing)
 
 This is the official implementation of **MV-Forcing**.
 
